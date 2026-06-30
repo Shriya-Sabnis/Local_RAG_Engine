@@ -1,0 +1,58 @@
+watch_dirs:
+  - "C:/Users/sabni/Desktop/TY Sem6/Projects"
+
+
+supported_extensions:
+  - .pdf
+  - .md
+  - .markdown
+  - .txt
+  - .text
+  - .log
+  - .py
+  - .js
+  - .ts
+  - .java
+  - .c
+  - .cpp
+  - .go
+  - .rs
+  - .html
+  - .css
+  - .json
+  - .yaml
+  - .yml
+  - .toml
+  - .sql
+  - .sh
+
+data_dir: ./data
+chroma_dir: ./data/chroma
+state_dir: ./data/state
+logs_dir: ./data/logs
+cache_dir: ./data/cache
+content_dir: "data/content"
+
+collection_name: local_knowledge_mesh
+
+chunking:
+  strategy: recursive_token
+  chunk_size: 500
+  chunk_overlap: 50
+
+retrieval:
+  top_k: 4
+
+runtime:
+  offline_only: true
+  localhost_only: true
+
+embedding:
+  ollama_base_url: "http://localhost:11434"
+  model_name: "nomic-embed-text"
+  timeout_seconds: 180
+
+llm:
+  base_url: "http://localhost:11434"
+  model_name: "qwen2.5:7b"
+  timeout_seconds: 180
